@@ -1,0 +1,97 @@
+{
+  "checked_at": "2026-06-15T16:20:26.547460+00:00",
+  "docx": "paper-output/?????????????????-???.docx",
+  "summary": {
+    "total_references": 14,
+    "with_url": 13,
+    "ok": 12,
+    "blocked_or_unstable": 1,
+    "no_url": 1
+  },
+  "results": [
+    {
+      "index": 1,
+      "status": "ok",
+      "note": "browser/web check accessible",
+      "url": "https://www.smithsonianmag.com/smart-news/artificial-intelligence-art-wins-colorado-state-fair-180980703/"
+    },
+    {
+      "index": 2,
+      "status": "ok",
+      "note": "browser/web check accessible PDF",
+      "url": "https://www.copyright.gov/ai/docs/district-court-decision-affirming-refusal-of-registration.pdf"
+    },
+    {
+      "index": 3,
+      "status": "ok",
+      "note": "browser/web check accessible PDF",
+      "url": "https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf"
+    },
+    {
+      "index": 4,
+      "status": "ok",
+      "note": "browser/web check accessible",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html"
+    },
+    {
+      "index": 5,
+      "status": "ok",
+      "note": "HTTP check returned 200",
+      "url": "https://xzfg.moj.gov.cn/law/download?LawID=934&type=pdf"
+    },
+    {
+      "index": 6,
+      "status": "ok",
+      "note": "accessible by navigating UbuWeb > Aspen > no. 5+6 > Three Essays; direct page opens in browser tool",
+      "url": "https://www.ubu.com/aspen/aspen5and6/threeEssays.html"
+    },
+    {
+      "index": 7,
+      "status": "no_url",
+      "note": "reference item has no URL in the DOCX",
+      "url": null
+    },
+    {
+      "index": 8,
+      "status": "ok",
+      "note": "HTTP check returned 206 partial content for PDF",
+      "url": "https://english.bjinternetcourt.gov.cn/pdf/BeijingInternetCourtCivilJudgment112792023.pdf"
+    },
+    {
+      "index": 9,
+      "status": "ok",
+      "note": "browser/web check accessible PDF",
+      "url": "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf"
+    },
+    {
+      "index": 10,
+      "status": "ok",
+      "note": "browser/web check accessible PDF",
+      "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+    },
+    {
+      "index": 11,
+      "status": "blocked_or_unstable",
+      "note": "search index confirms the CourtListener docket exists, but direct fetch/open returns 403 Forbidden in the check environment",
+      "url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/"
+    },
+    {
+      "index": 12,
+      "status": "ok",
+      "note": "browser/web check accessible",
+      "url": "https://dockets.justia.com/docket/new-york/nysdce/1:2025md03143/640396"
+    },
+    {
+      "index": 13,
+      "status": "ok",
+      "note": "browser/web check accessible",
+      "url": "https://cand.uscourts.gov/cases-e-filing/cases/323-cv-00201-who/andersen-et-al-v-stability-ai-ltd-et-al/"
+    },
+    {
+      "index": 14,
+      "status": "ok",
+      "note": "browser/web check accessible",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng"
+    }
+  ]
+}
