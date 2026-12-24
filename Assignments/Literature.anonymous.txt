@@ -1,0 +1,39 @@
+第二次书面平时作业：提取文献信息
+
+
+
+班级：写作与交流 *** 班
+
+
+
+姓名：***                            学号：***
+
+
+
+找到的期刊论文文献标题
+
+Content authenticities: A discussion on the values of provenance data for creatives and their audiences
+
+论文发表期刊（刊名、期号）
+
+C&C ’25: Proceedings of the 2025 Conference on Creativity and Cognition, 2025, pp. 128–140. DOI: 10.1145/3698061.3726918.
+
+用自己的话概括（或摘录）这篇论文的主要研究结论
+
+这篇文章对我的题目特别关键，因为它把“原创性判断”进一步推进到 provenance 层面。作者指出，随着 AI-generated digital content 的扩散，用户和创作者都更需要准确的 provenance information 来确保 content authenticity。也就是说，在 GenAI 时代，人们越来越不满足于只看作品本身，而是希望知道作品从哪里来、经过了什么处理、由谁在何种程度上介入。
+
+摘录值得注意的论文原文中的论点/分论点表述语句
+
+The proliferation of AI-generated digital content has intensified the user demand for accurate provenance information to ensure content authenticity.
+
+摘录值得注意的支持论文结论/论点的论文研究证据（包括现象证据、数据、理论依据、转引材料等）
+
+这篇论文本身就是在讨论 provenance data 对创作者及其受众的价值。文章的中心前提是：当 AI 生成内容越来越普遍时，真实性与信任感不再能由作品外观直接保证，而需要借助 provenance 信息来支撑判断。研究被收录于 C&C 2025，并聚焦 creatives 与 audiences 两端如何理解内容真实性的变化。 
+
+你目前的课程论文研究选题方向是什么？
+
+生成式人工智能时代原创性评价范式的转向：从作品独创性到可追踪判断
+
+这篇论文与你的研究选题方向有什么关联？
+
+这篇论文与我的选题高度契合，因为它直接讨论了 provenance data 如何支持 authenticity 判断。我的“可追踪判断”概念，正可以建立在这类 provenance 研究之上。

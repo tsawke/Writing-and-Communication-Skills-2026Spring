@@ -1,0 +1,263 @@
+{
+  "file": "anonymous+anonymous+17班+期末作业.docx",
+  "references": [
+    {
+      "num": 1,
+      "xml_p": 46,
+      "text": "[1] Sarah Kuta. Art Made With Artificial Intelligence Wins at State Fair[EB/OL]. Smithsonian Magazine, 2022-09-06[2026-06-05]. https://www.smithsonianmag.com/smart-news/artificial-intelligence-art-wins-colorado-state-fair-180980703/.",
+      "codes": [
+        "EB/OL"
+      ],
+      "urls": [
+        "https://www.smithsonianmag.com/smart-news/artificial-intelligence-art-wins-colorado-state-fair-180980703/"
+      ]
+    },
+    {
+      "num": 2,
+      "xml_p": 47,
+      "text": "[2] Thaler v. Perlmutter, 687 F. Supp. 3d 140 (D.D.C. 2023)[Z/OL]. United States District Court for the District of Columbia, 2023[2026-06-05]. https://www.copyright.gov/ai/docs/district-court-decision-affirming-refusal-of-registration.pdf.",
+      "codes": [
+        "Z/OL"
+      ],
+      "urls": [
+        "https://www.copyright.gov/ai/docs/district-court-decision-affirming-refusal-of-registration.pdf"
+      ]
+    },
+    {
+      "num": 3,
+      "xml_p": 48,
+      "text": "[3] Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)[Z/OL]. United States Court of Appeals for the District of Columbia Circuit, 2025[2026-06-05]. https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf.",
+      "codes": [
+        "Z/OL"
+      ],
+      "urls": [
+        "https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf"
+      ]
+    },
+    {
+      "num": 4,
+      "xml_p": 49,
+      "text": "[4] Supreme Court of the United States. No. 25-449, Stephen Thaler v. Shira Perlmutter: Docket[Z/OL]. 2026[2026-06-05]. https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html.",
+      "codes": [
+        "Z/OL"
+      ],
+      "urls": [
+        "https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html"
+      ]
+    },
+    {
+      "num": 5,
+      "xml_p": 50,
+      "text": "[5] 中华人民共和国国务院. 中华人民共和国著作权法实施条例[S/OL]. 2013-01-30[2026-06-05]. https://xzfg.moj.gov.cn/law/download?LawID=934&type=pdf.",
+      "codes": [
+        "S/OL"
+      ],
+      "urls": [
+        "https://xzfg.moj.gov.cn/law/download?LawID=934&type=pdf"
+      ]
+    },
+    {
+      "num": 6,
+      "xml_p": 51,
+      "text": "[6] Roland Barthes. The Death of the Author[J/OL]. Aspen, 1967(5-6)[2026-06-05]. https://www.ubu.com/aspen/aspen5and6/threeEssays.html.",
+      "codes": [
+        "J/OL"
+      ],
+      "urls": [
+        "https://www.ubu.com/aspen/aspen5and6/threeEssays.html"
+      ]
+    },
+    {
+      "num": 7,
+      "xml_p": 52,
+      "text": "[7] Michel Foucault. What Is an Author?[A]//Donald F. Bouchard, ed. Language, Counter-Memory, Practice: Selected Essays and Interviews[M]. Ithaca: Cornell University Press, 1977: 113-138.",
+      "codes": [
+        "A",
+        "M"
+      ],
+      "urls": []
+    },
+    {
+      "num": 8,
+      "xml_p": 53,
+      "text": "[8] Beijing Internet Court. A Civil Judgment: (2023) Jing 0491 Min Chu No. 11279 (Li v. Liu)[Z/OL]. 2023[2026-06-05]. https://english.bjinternetcourt.gov.cn/pdf/BeijingInternetCourtCivilJudgment112792023.pdf.",
+      "codes": [
+        "Z/OL"
+      ],
+      "urls": [
+        "https://english.bjinternetcourt.gov.cn/pdf/BeijingInternetCourtCivilJudgment112792023.pdf"
+      ]
+    },
+    {
+      "num": 9,
+      "xml_p": 54,
+      "text": "[9] U.S. Copyright Office. Zarya of the Dawn (Registration No. VAu001480196): Cancellation Decision[Z/OL]. 2023-02-21[2026-06-05]. https://www.copyright.gov/docs/zarya-of-the-dawn.pdf.",
+      "codes": [
+        "Z/OL"
+      ],
+      "urls": [
+        "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf"
+      ]
+    },
+    {
+      "num": 10,
+      "xml_p": 55,
+      "text": "[10] U.S. Copyright Office. Copyright and Artificial Intelligence, Part 2: Copyrightability[R/OL]. 2025-01[2026-06-05]. https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf.",
+      "codes": [
+        "R/OL"
+      ],
+      "urls": [
+        "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+      ]
+    },
+    {
+      "num": 11,
+      "xml_p": 56,
+      "text": "[11] The New York Times Company v. Microsoft Corporation, No. 1:23-cv-11195 (S.D.N.Y. 2023)[Z/OL]. CourtListener, 2023[2026-06-05]. https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/.",
+      "codes": [
+        "Z/OL"
+      ],
+      "urls": [
+        "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/"
+      ]
+    },
+    {
+      "num": 12,
+      "xml_p": 57,
+      "text": "[12] In re OpenAI, Inc. Copyright Infringement Litigation, No. 1:25-md-03143 (S.D.N.Y. 2025)[Z/OL]. Justia Dockets & Filings, 2025[2026-06-05]. https://dockets.justia.com/docket/new-york/nysdce/1:2025md03143/640396.",
+      "codes": [
+        "Z/OL"
+      ],
+      "urls": [
+        "https://dockets.justia.com/docket/new-york/nysdce/1:2025md03143/640396"
+      ]
+    },
+    {
+      "num": 13,
+      "xml_p": 58,
+      "text": "[13] Andersen v. Stability AI Ltd., No. 3:23-cv-00201 (N.D. Cal. 2023)[Z/OL]. United States District Court, Northern District of California, 2023[2026-06-05]. https://cand.uscourts.gov/cases-e-filing/cases/323-cv-00201-who/andersen-et-al-v-stability-ai-ltd-et-al/.",
+      "codes": [
+        "Z/OL"
+      ],
+      "urls": [
+        "https://cand.uscourts.gov/cases-e-filing/cases/323-cv-00201-who/andersen-et-al-v-stability-ai-ltd-et-al/"
+      ]
+    },
+    {
+      "num": 14,
+      "xml_p": 59,
+      "text": "[14] Directive (EU) 2019/790 of the European Parliament and of the Council of 17 April 2019 on Copyright and Related Rights in the Digital Single Market[S/OL]. EUR-Lex, 2019-04-17[2026-06-05]. https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng.",
+      "codes": [
+        "S/OL"
+      ],
+      "urls": [
+        "https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng"
+      ]
+    }
+  ],
+  "body_citations": [
+    {
+      "xml_p": 12,
+      "text": "[1]",
+      "nums": [
+        1
+      ]
+    },
+    {
+      "xml_p": 13,
+      "text": "[2][3][4]",
+      "nums": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "xml_p": 17,
+      "text": "[5]",
+      "nums": [
+        5
+      ]
+    },
+    {
+      "xml_p": 19,
+      "text": "[6][7]",
+      "nums": [
+        6,
+        7
+      ]
+    },
+    {
+      "xml_p": 23,
+      "text": "[8]",
+      "nums": [
+        8
+      ]
+    },
+    {
+      "xml_p": 24,
+      "text": "[9]",
+      "nums": [
+        9
+      ]
+    },
+    {
+      "xml_p": 24,
+      "text": "[10]",
+      "nums": [
+        10
+      ]
+    },
+    {
+      "xml_p": 29,
+      "text": "[11][12][13]",
+      "nums": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "xml_p": 33,
+      "text": "[14]",
+      "nums": [
+        14
+      ]
+    }
+  ],
+  "used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "issues": [
+    {
+      "kind": "invalid_code",
+      "ref": 7,
+      "code": "A"
+    },
+    {
+      "kind": "body_citation_not_superscript",
+      "paragraph": 13,
+      "run": 13,
+      "run_text": "2026 "
+    },
+    {
+      "kind": "body_citation_not_superscript",
+      "paragraph": 13,
+      "run": 15,
+      "run_text": " 3 "
+    }
+  ]
+}

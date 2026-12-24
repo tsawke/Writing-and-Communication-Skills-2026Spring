@@ -1,0 +1,12 @@
+
+
+# Local originals containing personal information
+/WCS.pdf
+/paper-context/aigc/aigc-style-report-original-rerun.json
+/paper-context/aigc/aigc-style-report-polished.json
+/paper-context/aigc/aigc-style-report.json
+/paper-context/aigc/polished-text.txt
+/paper-context/aigc/source-text.txt
+/paper-context/reference-compliance-check.json
+/paper-context/render-current-paper/current-paper.pdf
+/paper-context/rendered-polished/polished.pdf

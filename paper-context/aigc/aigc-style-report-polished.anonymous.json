@@ -1,0 +1,499 @@
+{
+  "schema_version": "1.0",
+  "source": "D:\\workspace\\Writing-and-Communication-Skills-2026Spring\\paper-context\\aigc\\polished-text.txt",
+  "summary": {
+    "overall_risk": "low",
+    "paragraph_count": 53,
+    "risk_counts": {
+      "clear": 52,
+      "low": 1,
+      "medium": 0,
+      "high": 0
+    },
+    "pattern_counts": {
+      "rigid_sequence": 1
+    },
+    "hard_failures": []
+  },
+  "findings": [
+    {
+      "paragraph": 1,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "生成式人工智能时代的作者身份再分配"
+    },
+    {
+      "paragraph": 2,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "——以提示者、开发者与数据创作者为中心"
+    },
+    {
+      "paragraph": 3,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "anonymous"
+    },
+    {
+      "paragraph": 4,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "（南方科技大学 致仁书院）"
+    },
+    {
+      "paragraph": 5,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "摘要：生成式人工智能使“谁是作者”这一问题从单一自然人的确认，转向多个主体之间的贡献分配。本文以 Midjourney 获奖作品、Thaler 案、Zarya of the Dawn、北京互联网法院 AI 图片案和欧盟文本与数据挖掘规则为材"
+    },
+    {
+      "paragraph": 6,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "关键词：生成式人工智能；作者身份；提示词；训练数据；著作权"
+    },
+    {
+      "paragraph": 7,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "一、引言：获奖图像背后被挤到台前的“作者”"
+    },
+    {
+      "paragraph": 8,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "2022 年，Jason Allen 借助 Midjourney 生成并后期加工的《Théâtre D’opéra Spatial》获得美国科罗拉多州博览会数字艺术类别奖项。[1] 这一事件起初更像一则艺术新闻，却很快成为版权讨论中的典型案"
+    },
+    {
+      "paragraph": 9,
+      "score": 1,
+      "risk": "low",
+      "patterns": [
+        "rigid_sequence"
+      ],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "如果问题仅限于“AI 能否成为作者”，答案相对明确。Thaler v. Perlmutter 案中，申请人将由“Creativity Machine”自主生成的图像提交登记，并主张机器应被列为作者。美国地区法院维持版权局拒绝登记的决定，哥伦"
+    },
+    {
+      "paragraph": 10,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "然而，排除“AI 作者”只解决了最容易的一层问题。生成式 AI 已经进入图像、文本、音乐、代码等内容生产场景，人的作用也不再像传统绘画或写作那样一眼可辨。用户有时只是输入一句模糊要求，有时却会反复调整提示词、参数、构图和细节；开发者没有亲手"
+    },
+    {
+      "paragraph": 11,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "因此，本文既不主张把 AI 放入作者位置，也不把所有 AI 生成结果都直接归给最靠前的用户。更稳妥的做法，是把作者身份理解为一种分级的、多主体归属关系：先确认最终表达中是否存在可识别的人类创造性选择，再分别处理用户权利、平台责任和训练数据创"
+    },
+    {
+      "paragraph": 12,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "二、作者身份与权利归属为什么会松动"
+    },
+    {
+      "paragraph": 13,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "在传统著作权叙事中，作者身份与权利归属通常紧密相连。一个人写小说、绘图像、谱曲时，通常就是作品的初始作者；即使随后出现职务作品、委托创作或合同转让，制度也会先寻找可以归因的创作者，再讨论财产权如何流转。中国著作权制度同样将作品界定为具有独创"
+    },
+    {
+      "paragraph": 14,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "生成式 AI 恰恰会使这条联系变得松动。用户确实给出指令，但最终的文字、图像或旋律往往由模型在巨大的可能空间中生成；模型开发者确实搭建了系统，却通常没有针对某一件具体作品作出表达选择；训练数据创作者确实提供了学习材料，但多数材料不会以可辨认"
+    },
+    {
+      "paragraph": 15,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "从文论角度看，罗兰·巴特提出的“作者之死”和福柯关于“作者功能”的讨论，对理解这一变化具有启发意义。[6][7] 巴特提醒人们，文本意义并不完全由作者意图决定；福柯则将“作者”视为一种分类、归责和组织话语的功能。生成式 AI 并未使作者彻底"
+    },
+    {
+      "paragraph": 16,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "不过，文学理论不能直接替代法律判断。现实纠纷最终仍会回到署名、许可、侵权、收益和责任等问题。仅说“作品是多方共同作用的结果”，虽然具有开放性，却难以操作；强行回到“只能有一个作者”，又会遮蔽 AI 创作链条中的复杂劳动。较可行的路径，是把作"
+    },
+    {
+      "paragraph": 17,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "三、提示者、模型开发者与训练数据创作者的三重张力"
+    },
+    {
+      "paragraph": 18,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "（一）提示者：关键是表达控制，而不是“写了提示词”"
+    },
+    {
+      "paragraph": 19,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "提示者是生成式 AI 输出中最容易被看见的主体，但其法律地位并不稳定。北京互联网法院在“李某诉刘某”案中认为，原告使用 Stable Diffusion 时输入提示词、设置参数，并经过多次调整和选择生成涉案图片，该过程体现了审美判断与智力投"
+    },
+    {
+      "paragraph": 20,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "美国版权局在 Zarya of the Dawn 事件中的态度则更为审慎。它承认漫画的文字内容以及文字、图像的选择和编排包含人类创作成分，但将 Midjourney 生成的单幅图像排除在登记范围之外。[9] 2025 年美国版权局关于 AI"
+    },
+    {
+      "paragraph": 21,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "这两种思路并非完全冲突。真正需要考察的，不是用户是否输入过文字，而是最终作品中能否识别出其表达选择。如果用户只输入“画一只可爱的猫”，姿态、构图、光线、背景几乎都由系统决定，那么直接把用户认定为作者就显得勉强。相反，如果用户先有草图或清晰构"
+    },
+    {
+      "paragraph": 22,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "这一区分也能避免两个极端。过宽地承认提示者作者身份，会使“点击生成”获得过强版权，进而挤压公共领域和后续创作；过窄地否认提示者贡献，又会抹去真实存在的审美劳动和编辑劳动。更合适的判断，是将提示词、生成记录、筛选过程、修改痕迹和最终编排结合起"
+    },
+    {
+      "paragraph": 23,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "（二）模型开发者：不是每件输出的作者，却是创作环境的设计者"
+    },
+    {
+      "paragraph": 24,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "模型开发者的贡献比提示者更基础，却更难落到单个作品上。没有模型架构、训练策略、数据清洗、对齐方式和产品界面，用户不可能得到现在这样的输出。但在某一张图片、某一段文字或某一首歌中，开发者通常没有对具体表达作出直接选择。若把模型开发者普遍认定为"
+    },
+    {
+      "paragraph": 25,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "不过，不把开发者列为作者，并不意味着其可以在制度上隐身。平台往往一方面通过服务条款安排输出物的使用权，另一方面又尽量避免承担作者层面的责任。围绕 OpenAI、Microsoft、Stability AI 等公司的版权诉讼表明，争议不仅发生"
+    },
+    {
+      "paragraph": 26,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "因此，对模型开发者更合适的要求不是普遍署名，而是承担相应的平台责任。平台至少应提高训练数据来源、版权风险和权利限制的透明度；保存必要的生成日志，以便争议发生时判断用户贡献和潜在侵权来源；在模型反复输出与特定作品高度相似的内容，或者复制水印、"
+    },
+    {
+      "paragraph": 27,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "（三）训练数据创作者：很难署名，但不该被当成背景噪声"
+    },
+    {
+      "paragraph": 28,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "训练数据创作者是三类主体中最不容易被看见的一方。生成式 AI 之所以能写作、绘图、作曲或生成代码，离不开大量既有作品提供语言习惯、构图方式、风格线索和问题解决范式。可是，这些贡献通常不会完整出现在某个具体输出中。即使用户要求“模仿某位画家的"
+    },
+    {
+      "paragraph": 29,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "不同法域已经作出不完全相同的回应。美国法中的核心争点往往集中在训练行为是否构成合理使用，以及输出是否与原作品存在实质性相似；欧盟《数字单一市场版权指令》第 3 条和第 4 条则规定文本与数据挖掘例外，其中第 4 条允许对合法可获取作品进行文"
+    },
+    {
+      "paragraph": 30,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "当然，把所有训练数据创作者都认定为 AI 输出的共同作者并不现实。训练数据规模巨大、来源复杂，多数数据与最终结果之间也缺乏直接表达联系。更可行的做法，是把他们的利益放在数据治理层面处理：对可识别复制或高度近似的输出，继续适用传统侵权规则；对"
+    },
+    {
+      "paragraph": 31,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "四、分级、多主体归属的判断路径"
+    },
+    {
+      "paragraph": 32,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "面对生成式 AI 作品，最简化的做法是二分：要么认为只要有人输入提示词，输出就可以保护；要么认为凡是 AI 参与过的部分一律不保护。但现实创作并不会如此整齐。较稳妥的方案，是按照人类控制程度和既有作品关联性进行分层判断。用户只给出非常笼统的"
+    },
+    {
+      "paragraph": 33,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "这种分层思路的关键，是把几个问题分开追问。作者身份回答的是：最终表达中哪些内容可以归因于人的创造性选择。权利归属回答的是：这些可保护部分的财产权由谁享有，是否受到合同、平台规则或委托关系影响。平台责任回答的是：模型提供者是否因训练、输出或管"
+    },
+    {
+      "paragraph": 34,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "在实际操作中，分级方案也能转化为相对具体的证明要求。对用户而言，保存提示词版本、参数设置、生成次数、草图、后期修改和筛选记录，有助于说明自己的创作投入。对平台而言，提供生成日志、版权风险提示、权利保留识别和投诉处理渠道，可以降低争议发生后的"
+    },
+    {
+      "paragraph": 35,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "分级归属并不是削弱人类作者，而是为了在 AI 基础设施中重新确认人的位置。提示者不是天然作者，但真实的审美判断和表达控制应当被承认；模型开发者不是每个输出的作者，但其对创作环境和风险的塑造不能被忽略；训练数据创作者不是每个结果的署名者，但其"
+    },
+    {
+      "paragraph": 36,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "五、结语"
+    },
+    {
+      "paragraph": 37,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "生成式 AI 带来的作者身份危机，并不是凭空出现的全新问题。现代文论早已提醒人们，作品意义不一定由单个作者完全控制；网络协作、开源软件和维基百科也表明，创作可以由多个主体共同完成。AI 的特殊之处在于，它把这种分布式创作放进了商业化、规模化"
+    },
+    {
+      "paragraph": 38,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "因此，生成式 AI 时代的作者身份，应从单一归属转向分级判断，从只追问“谁是作者”转向分别确认人类表达、权利控制、平台责任和数据补偿。AI 既不是可以独立享有权利的作者，也不是完全中性的工具；它更像一种重新组织创作劳动的基础设施。真正需要重"
+    },
+    {
+      "paragraph": 39,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "参考文献（引文注释）："
+    },
+    {
+      "paragraph": 40,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[1] Sarah Kuta. Art Made With Artificial Intelligence Wins at State Fair[EB/OL]. Smithsonian Magazine, 2022-09-06[2026-0"
+    },
+    {
+      "paragraph": 41,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[2] Thaler v. Perlmutter, 687 F. Supp. 3d 140 (D.D.C. 2023)[Z/OL]. United States District Court for the District of Colu"
+    },
+    {
+      "paragraph": 42,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[3] Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025)[Z/OL]. United States Court of Appeals for the District of Colu"
+    },
+    {
+      "paragraph": 43,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[4] Supreme Court of the United States. No. 25-449, Stephen Thaler v. Shira Perlmutter: Docket[Z/OL]. 2026[2026-06-05]. "
+    },
+    {
+      "paragraph": 44,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[5] 中华人民共和国国务院. 中华人民共和国著作权法实施条例[S/OL]. 2013-01-30[2026-06-05]. https://xzfg.moj.gov.cn/law/download?LawID=934&type=pdf."
+    },
+    {
+      "paragraph": 45,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[6] Roland Barthes. The Death of the Author[J/OL]. Aspen, 1967(5-6)[2026-06-05]. https://www.ubu.com/aspen/aspen5and6/th"
+    },
+    {
+      "paragraph": 46,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[7] Michel Foucault. What Is an Author?[A]//Donald F. Bouchard, ed. Language, Counter-Memory, Practice: Selected Essays "
+    },
+    {
+      "paragraph": 47,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[8] Beijing Internet Court. A Civil Judgment: (2023) Jing 0491 Min Chu No. 11279 (Li v. Liu)[Z/OL]. 2023[2026-06-05]. ht"
+    },
+    {
+      "paragraph": 48,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[9] U.S. Copyright Office. Zarya of the Dawn (Registration No. VAu001480196): Cancellation Decision[Z/OL]. 2023-02-21[20"
+    },
+    {
+      "paragraph": 49,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[10] U.S. Copyright Office. Copyright and Artificial Intelligence, Part 2: Copyrightability[R/OL]. 2025-01[2026-06-05]. "
+    },
+    {
+      "paragraph": 50,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[11] The New York Times Company v. Microsoft Corporation, No. 1:23-cv-11195 (S.D.N.Y. 2023)[Z/OL]. CourtListener, 2023[2"
+    },
+    {
+      "paragraph": 51,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[12] In re OpenAI, Inc. Copyright Infringement Litigation, No. 1:25-md-03143 (S.D.N.Y. 2025)[Z/OL]. Justia Dockets & Fil"
+    },
+    {
+      "paragraph": 52,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[13] Andersen v. Stability AI Ltd., No. 3:23-cv-00201 (N.D. Cal. 2023)[Z/OL]. United States District Court, Northern Dis"
+    },
+    {
+      "paragraph": 53,
+      "score": 0,
+      "risk": "clear",
+      "patterns": [],
+      "cliche_terms": [],
+      "repeated_start": false,
+      "text_preview": "[14] Directive (EU) 2019/790 of the European Parliament and of the Council of 17 April 2019 on Copyright and Related Rig"
+    }
+  ]
+}
